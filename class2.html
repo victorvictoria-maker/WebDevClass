@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Class</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        form {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            width: 100%;
+            max-width: 380px;
+        }
+
+        form::before {
+            content: '✨ Welcome';
+            display: block;
+            font-size: 24px;
+            font-weight: 600;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        form::after {
+            content: 'Please sign in to continue';
+            display: block;
+            font-size: 14px;
+            color: #6b7280;
+            margin-bottom: 32px;
+            text-align: center;
+        }
+
+        div {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: #374151;
+            margin-bottom: 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 15px;
+            font-family: inherit;
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            outline: none;
+            transition: all 0.3s ease;
+            background: #f9fafb;
+        }
+
+        input::placeholder {
+            color: #9ca3af;
+        }
+
+        input:focus {
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+        }
+
+        /* Checkbox inline styles */
+        .checkbox-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .checkbox-wrapper input[type="checkbox"] {
+            width: auto;
+            padding: 0;
+            cursor: pointer;
+            accent-color: #667eea;
+        }
+
+        .checkbox-wrapper span {
+            font-size: 14px;
+            color: #374151;
+            cursor: pointer;
+        }
+
+        /* Radio button styles */
+        .radio-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .radio-wrapper label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 0;
+            cursor: pointer;
+        }
+
+        .radio-wrapper input[type="radio"] {
+            width: auto;
+            padding: 0;
+            cursor: pointer;
+            accent-color: #667eea;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: 600;
+            font-family: inherit;
+            color: white;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 12px;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <div>
+            <label for="username">Username</label>
+            <input type="text" placeholder="Enter your username" required id="username" name="username" disabled>
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input type="email" placeholder="Enter your email" required id="email" name="email">
+        </div>
+        <div>
+            <label for="phone">Phone</label>
+            <input type="tel" placeholder="Enter your phone number" required id="phone" name="phone" value="+234903898745" readonly >
+        </div>
+        <div>
+            <label for="password">Password</label>
+            <input type="password" placeholder="Enter your password" required id="password" name="password">
+        </div>
+        <div class="checkbox-wrapper">
+            <input type="checkbox" name="remember" id="remember"> <span>Remember me</span>
+        </div>
+
+        <div class="radio-wrapper">
+            <label><input type="radio" name="gender" id="male"> Male</label>
+            <label><input type="radio" name="gender" id="female"> Female</label>
+            <label><input type="radio" name="gender" id="others"> Others</label>
+        </div>
+
+        <input type="file" name="" id="">
+       
+        <button type="submit">Sign In</button>
+    </form>
+</body>
+</html>
